@@ -1,11 +1,5 @@
 # FitFlow Islamabad
 
-**Student:** Muhammad Saim  
-**Roll number:** 24i2064  
-**Section:** CY-C  
-**Course:** CS4032 Web Programming  
-**Assignment:** 02 - Business Website Development Using React
-
 FitFlow Islamabad is a responsive React application for discovering and booking small-group fitness classes. It is designed for university students and young professionals in Islamabad who need to compare class time, price, level, coach, and availability before making a selection.
 
 All bookings and payments are simulated. The application uses only local data and browser storage.
