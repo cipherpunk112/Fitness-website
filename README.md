@@ -7,8 +7,7 @@ All bookings and payments are simulated. The application uses only local data an
 ## Links
 
 - **GitHub repository:** https://github.com/cipherpunk112/Fitness-website
-- **Deployed application:**https://fitness-website-five-gamma.vercel.app/booking
-- **Final commit:** To be entered after the final source is pushed to GitHub.
+- **Deployed application:** https://fitness-website-five-gamma.vercel.app/booking
 
 ## Setup
 
